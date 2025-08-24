@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Get Help with ResumeBuilder Pro | Support & Feedback</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Contact ResumeBuilder Pro for support, feedback, or questions about our free resume and cover letter generator. We're here to help you succeed in your job search.">
+    <meta name="keywords" content="contact ResumeBuilder Pro, resume builder support, help with resume, customer service, feedback, questions">
+    <meta name="author" content="ResumeBuilder Pro">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://resumebuilder-pro.replit.app/contact.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Contact Us - Get Help with ResumeBuilder Pro">
+    <meta property="og:description" content="Contact ResumeBuilder Pro for support, feedback, or questions about our free resume and cover letter generator.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://resumebuilder-pro.replit.app/contact.html">
+    <meta property="og:image" content="https://resumebuilder-pro.replit.app/attached_assets/generated_images/Hero_background_image_19d88b51.png">
+    <meta property="og:site_name" content="ResumeBuilder Pro">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact Us - Get Help with ResumeBuilder Pro">
+    <meta name="twitter:description" content="Contact ResumeBuilder Pro for support, feedback, or questions.">
+    <meta name="twitter:image" content="https://resumebuilder-pro.replit.app/attached_assets/generated_images/Hero_background_image_19d88b51.png">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Stylesheets -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "name": "Contact ResumeBuilder Pro",
+        "description": "Get in touch with ResumeBuilder Pro for support and feedback",
+        "url": "https://resumebuilder-pro.replit.app/contact.html",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "ResumeBuilder Pro",
+            "url": "https://resumebuilder-pro.replit.app/"
+        },
+        "mainEntity": {
+            "@type": "Organization",
+            "name": "ResumeBuilder Pro",
+            "url": "https://resumebuilder-pro.replit.app/",
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "contactType": "Customer Support"
+            }
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="index.html" class="logo" data-testid="logo-link">
+                <i class="fas fa-file-alt" aria-hidden="true"></i>
+                ResumeBuilder Pro
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link" data-testid="nav-home">Home</a></li>
+                <li><a href="resume.html" class="nav-link" data-testid="nav-resume">Resume</a></li>
+                <li><a href="cover.html" class="nav-link" data-testid="nav-cover-letter">Cover Letter</a></li>
+                <li><a href="about.html" class="nav-link" data-testid="nav-about">About</a></li>
+                <li><a href="contact.html" class="nav-link active" data-testid="nav-contact">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" data-testid="theme-toggle">
+                        <i class="fas fa-moon" id="themeIcon" aria-hidden="true"></i>
+                    </button>
+                </li>
+            </ul>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle mobile menu" data-testid="mobile-menu-toggle">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main">
+        <section class="contact">
+            <div class="contact-container">
+                <div class="section-header">
+                    <h1>Contact Us</h1>
+                    <p>Have questions, suggestions, or need help? We'd love to hear from you. Send us a message and we'll get back to you as soon as possible.</p>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm" aria-label="Contact form">
+                        <div class="form-group">
+                            <label for="contactName">Your Name *</label>
+                            <input 
+                                type="text" 
+                                id="contactName"
+                                class="form-control" 
+                                required
+                                data-testid="input-contact-name"
+                            />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input 
+                                type="email" 
+                                id="contactEmail"
+                                class="form-control" 
+                                required
+                                data-testid="input-contact-email"
+                            />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <input 
+                                type="text" 
+                                id="contactSubject"
+                                class="form-control" 
+                                required 
+                                placeholder="What is your message about?"
+                                data-testid="input-contact-subject"
+                            />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Message *</label>
+                            <textarea 
+                                id="contactMessage"
+                                class="form-control" 
+                                rows="6" 
+                                required 
+                                placeholder="Please describe your question, suggestion, or issue in detail..."
+                                data-testid="input-contact-message"
+                            ></textarea>
+                        </div>
+
+                        <button 
+                            type="submit" 
+                            class="btn btn-primary"
+                            data-testid="button-submit-contact"
+                        >
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            Send Message
+                        </button>
+                    </form>
+
+                    <div style="margin-top: 3rem; padding: 2rem; background-color: var(--bg-tertiary); border-radius: 0.5rem;">
+                        <h3 style="margin-bottom: 1rem;">Other Ways to Reach Us</h3>
+                        <p style="margin-bottom: 0.5rem; color: var(--text-secondary);">
+                            <strong>Response Time:</strong> We typically respond within 24 hours during business days.
+                        </p>
+                        <p style="margin-bottom: 0.5rem; color: var(--text-secondary);">
+                            <strong>Support Hours:</strong> Monday - Friday, 9 AM - 5 PM EST
+                        </p>
+                        <p style="color: var(--text-secondary);">
+                            <strong>General Inquiries:</strong> For general questions about our services, feature requests, or feedback.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ResumeBuilder Pro</h4>
+                    <p>Free professional resume and cover letter generator to help you land your dream job.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Tools</h4>
+                    <ul>
+                        <li><a href="resume.html" data-testid="footer-resume-link">Resume Generator</a></li>
+                        <li><a href="cover.html" data-testid="footer-cover-link">Cover Letter Generator</a></li>
+                        <li><a href="about.html" data-testid="footer-about-link">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html" data-testid="footer-contact-link">Contact Us</a></li>
+                        <li><a href="privacy.html" data-testid="footer-privacy-link">Privacy Policy</a></li>
+                        <li><a href="terms.html" data-testid="footer-terms-link">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#" aria-label="Follow us on Twitter" data-testid="social-twitter">Twitter</a></li>
+                        <li><a href="#" aria-label="Follow us on LinkedIn" data-testid="social-linkedin">LinkedIn</a></li>
+                        <li><a href="#" aria-label="Like us on Facebook" data-testid="social-facebook">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ResumeBuilder Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Generator - Create Professional Resume | ResumeBuilder Pro</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Create a professional resume with our free resume generator. Easy-to-use form, instant preview, download as TXT file. Perfect for job applications and career advancement.">
+    <meta name="keywords" content="resume generator, create resume, professional resume, free resume builder, CV generator, job application, career tools">
+    <meta name="author" content="ResumeBuilder Pro">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://resumebuilder-pro.replit.app/resume.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Resume Generator - Create Professional Resume | ResumeBuilder Pro">
+    <meta property="og:description" content="Create a professional resume with our free resume generator. Easy-to-use form, instant preview, download as TXT file.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://resumebuilder-pro.replit.app/resume.html">
+    <meta property="og:image" content="https://resumebuilder-pro.replit.app/attached_assets/generated_images/Hero_background_image_19d88b51.png">
+    <meta property="og:site_name" content="ResumeBuilder Pro">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Resume Generator - Create Professional Resume">
+    <meta name="twitter:description" content="Create a professional resume with our free resume generator.">
+    <meta name="twitter:image" content="https://resumebuilder-pro.replit.app/attached_assets/generated_images/Hero_background_image_19d88b51.png">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Stylesheets -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Resume Generator",
+        "description": "Create professional resumes with our free generator tool",
+        "url": "https://resumebuilder-pro.replit.app/resume.html",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "ResumeBuilder Pro",
+            "url": "https://resumebuilder-pro.replit.app/"
+        },
+        "mainEntity": {
+            "@type": "SoftwareApplication",
+            "name": "Resume Generator",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Any"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="index.html" class="logo" data-testid="logo-link">
+                <i class="fas fa-file-alt" aria-hidden="true"></i>
+                ResumeBuilder Pro
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link" data-testid="nav-home">Home</a></li>
+                <li><a href="resume.html" class="nav-link active" data-testid="nav-resume">Resume</a></li>
+                <li><a href="cover.html" class="nav-link" data-testid="nav-cover-letter">Cover Letter</a></li>
+                <li><a href="about.html" class="nav-link" data-testid="nav-about">About</a></li>
+                <li><a href="contact.html" class="nav-link" data-testid="nav-contact">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" data-testid="theme-toggle">
+                        <i class="fas fa-moon" id="themeIcon" aria-hidden="true"></i>
+                    </button>
+                </li>
+            </ul>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle mobile menu" data-testid="mobile-menu-toggle">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main">
+        <section class="generator">
+            <div class="generator-container">
+                <div class="section-header">
+                    <h1>Resume Generator</h1>
+                    <p>Fill out the form below to generate your professional resume. All fields are optional - include only what's relevant to your career.</p>
+                </div>
+
+                <div class="generator-layout">
+                    <div class="form-section">
+                        <form id="resumeForm" aria-label="Resume information form">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input 
+                                    type="text" 
+                                    id="fullName"
+                                    class="form-control" 
+                                    required 
+                                    aria-describedby="fullNameHelp"
+                                    data-testid="input-full-name"
+                                />
+                                <small id="fullNameHelp" class="sr-only">Enter your full name as you want it to appear on your resume</small>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input 
+                                        type="email" 
+                                        id="email"
+                                        class="form-control" 
+                                        required
+                                        data-testid="input-email"
+                                    />
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input 
+                                        type="tel" 
+                                        id="phone"
+                                        class="form-control"
+                                        data-testid="input-phone"
+                                    />
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City</label>
+                                    <input 
+                                        type="text" 
+                                        id="city"
+                                        class="form-control"
+                                        data-testid="input-city"
+                                    />
+                                </div>
+                                <div class="form-group">
+                                    <label for="state">State/Province</label>
+                                    <input 
+                                        type="text" 
+                                        id="state"
+                                        class="form-control"
+                                        data-testid="input-state"
+                                    />
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="website">Website/LinkedIn</label>
+                                <input 
+                                    type="url" 
+                                    id="website"
+                                    class="form-control" 
+                                    placeholder="https://linkedin.com/in/yourname"
+                                    data-testid="input-website"
+                                />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="summary">Professional Summary</label>
+                                <textarea 
+                                    id="summary"
+                                    class="form-control" 
+                                    rows="4" 
+                                    placeholder="Brief overview of your professional background and career objectives..."
+                                    data-testid="input-summary"
+                                ></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="experience">Work Experience</label>
+                                <textarea 
+                                    id="experience"
+                                    class="form-control" 
+                                    rows="6" 
+                                    placeholder="Job Title - Company Name (Start Date - End Date)&#10;• Achievement or responsibility&#10;• Achievement or responsibility&#10;&#10;Previous Job Title - Previous Company (Start Date - End Date)&#10;• Achievement or responsibility"
+                                    data-testid="input-experience"
+                                ></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="education">Education</label>
+                                <textarea 
+                                    id="education"
+                                    class="form-control" 
+                                    rows="3" 
+                                    placeholder="Degree - University/Institution (Graduation Year)&#10;• Relevant coursework, GPA, honors, etc."
+                                    data-testid="input-education"
+                                ></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="skills">Skills</label>
+                                <textarea 
+                                    id="skills"
+                                    class="form-control" 
+                                    rows="3" 
+                                    placeholder="• Programming: JavaScript, Python, React&#10;• Languages: English (Native), Spanish (Fluent)&#10;• Software: Adobe Creative Suite, Microsoft Office"
+                                    data-testid="input-skills"
+                                ></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="additional">Additional Sections</label>
+                                <textarea 
+                                    id="additional"
+                                    class="form-control" 
+                                    rows="4" 
+                                    placeholder="Certifications, Awards, Volunteer Work, Projects, etc."
+                                    data-testid="input-additional"
+                                ></textarea>
+                            </div>
+
+                            <button 
+                                type="submit" 
+                                id="generateResumeBtn"
+                                class="btn btn-primary"
+                                data-testid="button-generate-resume"
+                            >
+                                <i class="fas fa-magic" aria-hidden="true"></i>
+                                Generate Resume
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="preview-section">
+                        <div class="preview-header">
+                            <h3>Resume Preview</h3>
+                            <div class="preview-actions">
+                                <button 
+                                    id="copyResumeBtn"
+                                    class="btn btn-secondary btn-sm" 
+                                    disabled
+                                    data-testid="button-copy-resume"
+                                >
+                                    <i class="fas fa-copy" aria-hidden="true"></i>
+                                    Copy
+                                </button>
+                                <button 
+                                    id="downloadResumeBtn"
+                                    class="btn btn-success btn-sm"
+                                    disabled
+                                    data-testid="button-download-resume"
+                                >
+                                    <i class="fas fa-download" aria-hidden="true"></i>
+                                    Download
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="preview-content" id="resumePreview" data-testid="resume-preview">
+                            <div style="text-align: center; color: var(--text-muted); padding: 2rem;">
+                                <i class="fas fa-file-alt" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.3;"></i>
+                                <p>Fill out the form and click "Generate Resume" to see your preview here</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ResumeBuilder Pro</h4>
+                    <p>Free professional resume and cover letter generator to help you land your dream job.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Tools</h4>
+                    <ul>
+                        <li><a href="resume.html" data-testid="footer-resume-link">Resume Generator</a></li>
+                        <li><a href="cover.html" data-testid="footer-cover-link">Cover Letter Generator</a></li>
+                        <li><a href="about.html" data-testid="footer-about-link">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html" data-testid="footer-contact-link">Contact Us</a></li>
+                        <li><a href="privacy.html" data-testid="footer-privacy-link">Privacy Policy</a></li>
+                        <li><a href="terms.html" data-testid="footer-terms-link">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#" aria-label="Follow us on Twitter" data-testid="social-twitter">Twitter</a></li>
+                        <li><a href="#" aria-label="Follow us on LinkedIn" data-testid="social-linkedin">LinkedIn</a></li>
+                        <li><a href="#" aria-label="Like us on Facebook" data-testid="social-facebook">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ResumeBuilder Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

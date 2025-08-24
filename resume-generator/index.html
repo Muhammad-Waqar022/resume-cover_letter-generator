@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeBuilder Pro - Free Professional Resume & Cover Letter Generator</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Create professional resumes and cover letters for free with ResumeBuilder Pro. Easy-to-use generator with instant download, mobile-friendly design, and privacy-focused approach.">
+    <meta name="keywords" content="resume builder, cover letter generator, free resume, professional resume, job application, career tools, CV builder">
+    <meta name="author" content="ResumeBuilder Pro">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://resumebuilder-pro.replit.app/">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="ResumeBuilder Pro - Free Professional Resume & Cover Letter Generator">
+    <meta property="og:description" content="Create professional resumes and cover letters for free with our easy-to-use generator. Instant download, mobile-friendly, and privacy-focused.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://resumebuilder-pro.replit.app/">
+    <meta property="og:image" content="https://resumebuilder-pro.replit.app/attached_assets/generated_images/Hero_background_image_19d88b51.png">
+    <meta property="og:site_name" content="ResumeBuilder Pro">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ResumeBuilder Pro - Free Professional Resume & Cover Letter Generator">
+    <meta name="twitter:description" content="Create professional resumes and cover letters for free with our easy-to-use generator.">
+    <meta name="twitter:image" content="https://resumebuilder-pro.replit.app/attached_assets/generated_images/Hero_background_image_19d88b51.png">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Stylesheets -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "ResumeBuilder Pro",
+        "description": "Free professional resume and cover letter generator",
+        "url": "https://resumebuilder-pro.replit.app/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "featureList": [
+            "Resume Generator",
+            "Cover Letter Generator", 
+            "Instant Download",
+            "Mobile Friendly",
+            "Privacy Focused"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="index.html" class="logo" data-testid="logo-link">
+                <i class="fas fa-file-alt" aria-hidden="true"></i>
+                ResumeBuilder Pro
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link active" data-testid="nav-home">Home</a></li>
+                <li><a href="resume.html" class="nav-link" data-testid="nav-resume">Resume</a></li>
+                <li><a href="cover.html" class="nav-link" data-testid="nav-cover-letter">Cover Letter</a></li>
+                <li><a href="about.html" class="nav-link" data-testid="nav-about">About</a></li>
+                <li><a href="contact.html" class="nav-link" data-testid="nav-contact">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" data-testid="theme-toggle">
+                        <i class="fas fa-moon" id="themeIcon" aria-hidden="true"></i>
+                    </button>
+                </li>
+            </ul>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle mobile menu" data-testid="mobile-menu-toggle">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1>Create Professional Resumes & Cover Letters</h1>
+                    <p>Build standout resumes and compelling cover letters in minutes. Our free generator helps you land your dream job with professional templates and easy-to-use tools.</p>
+                    <div class="cta-buttons">
+                        <a href="resume.html" class="btn btn-primary" data-testid="hero-create-resume">
+                            <i class="fas fa-file-alt" aria-hidden="true"></i>
+                            Create Resume
+                        </a>
+                        <a href="cover.html" class="btn btn-secondary" data-testid="hero-write-cover">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            Write Cover Letter
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img 
+                        src="attached_assets/generated_images/hero.png" 
+                        alt="Professional workspace with modern design elements and productivity tools" 
+                        data-testid="hero-image"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="features-container">
+                <div class="section-header">
+                    <h2>Why Choose ResumeBuilder Pro?</h2>
+                    <p>Our platform provides everything you need to create professional documents that get noticed by employers and help you advance your career.</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card" data-testid="feature-quick-easy">
+                        <div class="feature-icon">
+                            <i class="fas fa-rocket" aria-hidden="true"></i>
+                        </div>
+                        <h3>Quick & Easy</h3>
+                        <p>Generate professional resumes and cover letters in minutes with our intuitive form-based interface.</p>
+                    </div>
+                    
+                    <div class="feature-card" data-testid="feature-instant-download">
+                        <div class="feature-icon">
+                            <i class="fas fa-download" aria-hidden="true"></i>
+                        </div>
+                        <h3>Instant Download</h3>
+                        <p>Download your documents as TXT files or copy to clipboard for immediate use in applications.</p>
+                    </div>
+                    
+                    <div class="feature-card" data-testid="feature-mobile-friendly">
+                        <div class="feature-icon">
+                            <i class="fas fa-mobile-alt" aria-hidden="true"></i>
+                        </div>
+                        <h3>Mobile Friendly</h3>
+                        <p>Create and edit your documents on any device - desktop, tablet, or smartphone.</p>
+                    </div>
+                    
+                    <div class="feature-card" data-testid="feature-privacy-focused">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                        </div>
+                        <h3>Privacy Focused</h3>
+                        <p>Your personal information stays private. We don't store or share your data with third parties.</p>
+                    </div>
+                    
+                    <div class="feature-card" data-testid="feature-professional-templates">
+                        <div class="feature-icon">
+                            <i class="fas fa-palette" aria-hidden="true"></i>
+                        </div>
+                        <h3>Professional Templates</h3>
+                        <p>Choose from multiple professionally designed templates that work for any industry.</p>
+                    </div>
+                    
+                    <div class="feature-card" data-testid="feature-completely-free">
+                        <div class="feature-icon">
+                            <i class="fas fa-dollar-sign" aria-hidden="true"></i>
+                        </div>
+                        <h3>Completely Free</h3>
+                        <p>No hidden fees, subscriptions, or premium features. Everything is free forever.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Additional Section with Workspace Image -->
+        <section class="about-preview" style="padding: 4rem 0; background-color: var(--bg-secondary);">
+            <div class="features-container">
+                <div class="hero-container">
+                    <div class="hero-image">
+                        <img 
+                            src="attached_assets/generated_images/Office_workspace_image_c6c7b68e.png" 
+                            alt="Modern office workspace with laptop, coffee, and productivity setup" 
+                            style="border-radius: 1rem; box-shadow: var(--shadow-lg);"
+                            data-testid="workspace-image"
+                        />
+                    </div>
+                    <div class="hero-content">
+                        <h2>Professional Tools for Your Career Success</h2>
+                        <p>Join thousands of professionals who have successfully landed their dream jobs using our comprehensive resume and cover letter generator. Our tools are designed by career experts and optimized for modern hiring practices.</p>
+                        <div class="cta-buttons">
+                            <a href="about.html" class="btn btn-secondary" data-testid="learn-more-button">
+                                <i class="fas fa-info-circle" aria-hidden="true"></i>
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ResumeBuilder Pro</h4>
+                    <p>Free professional resume and cover letter generator to help you land your dream job.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Tools</h4>
+                    <ul>
+                        <li><a href="resume.html" data-testid="footer-resume-link">Resume Generator</a></li>
+                        <li><a href="cover.html" data-testid="footer-cover-link">Cover Letter Generator</a></li>
+                        <li><a href="about.html" data-testid="footer-about-link">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html" data-testid="footer-contact-link">Contact Us</a></li>
+                        <li><a href="privacy.html" data-testid="footer-privacy-link">Privacy Policy</a></li>
+                        <li><a href="terms.html" data-testid="footer-terms-link">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#" aria-label="Follow us on Twitter" data-testid="social-twitter">Twitter</a></li>
+                        <li><a href="#" aria-label="Follow us on LinkedIn" data-testid="social-linkedin">LinkedIn</a></li>
+                        <li><a href="#" aria-label="Like us on Facebook" data-testid="social-facebook">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ResumeBuilder Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
